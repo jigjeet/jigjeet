@@ -1,16 +1,53 @@
-## Hi there 👋
+# Hi there, I'm Jigjeet Yoezer 👋
 
-<!--
-**jigjeet/jigjeet** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Business Intelligence | Financial Engineering | Data Analytics
 
-Here are some ideas to get you started:
+🇧🇹 Based in Bhutan
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+I am a third-year Bachelor of Business Intelligence student specialising in Financial Engineering at BSB.
+
+I am passionate about transforming complex data into meaningful insights, solving real-world business challenges and exploring innovative financial technologies.
+
+Currently, I am undertaking an internship at the Department of Revenue and Customs, Bhutan.( which is irrelevant to my course )
+
+## Technical Skills
+
+- Python, SQL and R
+- Microsoft Excel
+- Financial Modelling and Forecasting
+- Data Analytics and Visualisation
+- Financial Risk Management
+- Machine Learning Fundamentals
+- Data Mining and Blockchain Fundamentals
+
+## Selected Certifications
+
+- Advanced Data Modeling — Meta
+- Oracle Autonomous Database Professional — Oracle
+- Mathematics for Machine Learning — Imperial College London
+- Financial Risk Management with VaR Techniques — EDUCBA
+- Econometrics — O.P. Jindal Global University
+
+## Leadership and Experience
+
+- Basic Military Training
+- Gyalsung Project Support
+- Class Representative
+- Creative Designer — G-Fest
+- Youth Leadership Programme
+
+## Areas of Interest
+
+- Business Intelligence
+- Financial Technology
+- Predictive Analytics
+- Machine Learning
+- Quantitative Finance
+
+## My Professional Vision
+
+To bridge the gap between finance, technology and data, contributing to Bhutan's digital transformation through innovative, data-driven solutions.
+
+> Turning data into insights, insights into decisions, and decisions into meaningful impact.
